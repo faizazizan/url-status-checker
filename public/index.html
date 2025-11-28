@@ -1,23 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Modern URL Status Checker - Bulk & CSV Support</title>
-    <meta name="description" content="Fast, modern, and free tool to check URL status codes in bulk. Paste URLs or upload a CSV file. Real-time results with status codes and response times.">
-    <meta name="keywords" content="url checker, status code checker, bulk url check, csv url check, website status, seo tool">
+    <meta name="description"
+        content="Fast, modern, and free tool to check URL status codes in bulk. Paste URLs or upload a CSV file. Real-time results with status codes and response times.">
+    <meta name="keywords"
+        content="url checker, status code checker, bulk url check, csv url check, website status, seo tool">
     <meta name="author" content="Modern URL Checker">
     <meta property="og:title" content="Modern URL Status Checker">
     <meta property="og:description" content="Check website statuses instantly. Bulk paste or CSV upload supported.">
     <meta property="og:type" content="website">
-    
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
-    
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <div class="background-blobs">
         <div class="blob blob-1"></div>
@@ -38,15 +42,22 @@
             </div>
 
             <div class="tab-content active" id="paste-content">
-                <textarea id="url-input" placeholder="Enter URLs here (one per line)...&#10;example.com&#10;https://google.com"></textarea>
+                <textarea id="url-input"
+                    placeholder="Enter URLs here (one per line)...&#10;example.com&#10;https://google.com"></textarea>
             </div>
 
             <div class="tab-content" id="upload-content">
                 <div class="upload-area" id="drop-zone">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                        <polyline points="17 8 12 3 7 8" />
+                        <line x1="12" y1="3" x2="12" y2="15" />
+                    </svg>
                     <p>Drag & Drop CSV file here</p>
                     <span>or</span>
-                    <button class="browse-btn" onclick="document.getElementById('csv-file').click()">Browse File</button>
+                    <button class="browse-btn" onclick="document.getElementById('csv-file').click()">Browse
+                        File</button>
                     <input type="file" id="csv-file" accept=".csv" hidden>
                     <p id="file-name" class="file-name"></p>
                 </div>
@@ -71,11 +82,16 @@
                         <label><input type="checkbox" checked value="offline" id="filter-offline"> Offline</label>
                     </div>
                     <button id="export-btn" class="icon-btn" title="Export to CSV">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                            <polyline points="7 10 12 15 17 10" />
+                            <line x1="12" y1="15" x2="12" y2="3" />
+                        </svg>
                     </button>
                 </div>
             </div>
-            
+
             <div class="results-grid" id="results-grid">
                 <!-- Results will be injected here -->
             </div>
@@ -84,4 +100,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>
